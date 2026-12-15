@@ -3,11 +3,11 @@
   "title": "LUTs do DJI Osmo Pocket 3: download oficial e fluxo de trabalho no iPhone",
   "description": "Encontre a LUT oficial da DJI de D-Log M para Rec.709 do Pocket 3, identifique seu modo de gravação e teste um arquivo .cube correspondente no iPhone.",
   "publishedAt": "2026-08-25",
-  "updatedAt": "2026-10-21",
+  "updatedAt": "2026-12-15",
   "category": "Resumo",
   "primaryKeyword": "luts dji osmo pocket 3",
   "readMinutes": 4,
-  "sourceFingerprint": "48818f74b3281027429344da7002752e9e645d3df6344cecb006ee6403ba5c03",
+  "sourceFingerprint": "5ebe76138ddca7429be14c56c66c4800d3d2d77db53a403ae06f168d64e9707a",
   "schemaVersion": 1,
   "locale": "pt-BR",
   "blocks": [
@@ -74,6 +74,14 @@
         "class": "text-2xl sm:text-3xl font-black tracking-tight mt-12 mb-4"
       },
       "html": "Teste seu arquivo no iPhone"
+    },
+    {
+      "kind": "html",
+      "tag": "p",
+      "attributes": {
+        "class": "text-text-muted"
+      },
+      "html": "Após baixar, abra Arquivos → Explorar → Downloads. Se for um ZIP, toque nele para criar uma pasta. Abra a pasta e procure o arquivo .cube. A Apple explica <a class=\"text-accent hover:underline\" href=\"https://support.apple.com/en-us/102440\" rel=\"noreferrer\" target=\"_blank\">onde encontrar os downloads</a> e <a class=\"text-accent hover:underline\" href=\"https://support.apple.com/en-us/102532\" rel=\"noreferrer\" target=\"_blank\">como abrir arquivos ZIP</a>. Selecione a LUT, não o ZIP."
     },
     {
       "kind": "html",

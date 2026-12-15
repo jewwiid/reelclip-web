@@ -5,7 +5,7 @@ export const POST_META = {
   "title": "DJI Osmo Pocket 3 LUTs: the official download and iPhone workflow",
   "description": "Find DJI’s official Pocket 3 D-Log M to Rec.709 LUT, identify your recording mode and test a matching .cube file on iPhone.",
   "publishedAt": "2026-08-25",
-  "updatedAt": "2026-10-20",
+  "updatedAt": "2026-12-15",
   "category": "Roundup" as const,
   "primaryKeyword": "dji osmo pocket 3 luts",
   "readMinutes": 4
@@ -23,6 +23,7 @@ export default function Post() {
 <PostP>A camera conversion prepares the source for a destination such as Rec.709. A creative look changes the appearance according to its declared input. Read the provider’s instructions: some looks expect Log directly, while others expect an already normalized image.</PostP>
 <PostP>If the editor already interprets or converts the source correctly, avoid adding the same conversion twice. There is no universal rule that every creative LUT should be stacked after any other LUT at a fixed strength.</PostP>
 <PostH2>Test your file on iPhone</PostH2>
+<PostP>After downloading, open Files → Browse → Downloads. If the download is a ZIP, tap it to create a folder, then open the folder and find the .cube file. Apple explains <PostLink href="https://support.apple.com/en-us/102440" external>where to find downloads</PostLink> and <PostLink href="https://support.apple.com/en-us/102532" external>how to open ZIP files</PostLink>. The ZIP itself is not the LUT to select.</PostP>
 <PostOl><li>Keep the original camera file and a note of the recording mode. Transfer it to a location your iPhone can access.</li><li>Extract the downloaded .cube file if necessary and make it available in Files.</li><li>In ReelClip, open your clip and use Adjust &amp; Style → LUTs → Import LUT. Select the imported file and inspect the preview.</li><li>For a technical conversion, follow the provider’s input requirements. Check skin, highlights and saturated colors across several parts of the recording.</li><li>Review a short saved sample before grading the whole project. Saving the video to your iPhone requires Creator mode.</li></PostOl>
 <PostP>Our <PostLink href="/blog/how-to-apply-lut-on-iphone">import walkthrough</PostLink> demonstrates the controls with a creative look. It does not establish calibrated conversion support for every DJI file or promise that a finished export will match another editor.</PostP>
 <PostH2>Choose additional looks carefully</PostH2>

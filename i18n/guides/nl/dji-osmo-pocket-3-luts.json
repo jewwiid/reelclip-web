@@ -3,11 +3,11 @@
   "title": "DJI Osmo Pocket 3 LUTs: de officiële download en iPhone-workflow",
   "description": "Vind DJI's officiële Pocket 3 D-Log M naar Rec.709 LUT, identificeer je opnamemodus en test een bijpassend .cube-bestand op iPhone.",
   "publishedAt": "2026-08-25",
-  "updatedAt": "2026-10-21",
+  "updatedAt": "2026-12-15",
   "category": "Overzicht",
   "primaryKeyword": "dji osmo pocket 3 luts",
   "readMinutes": 4,
-  "sourceFingerprint": "48818f74b3281027429344da7002752e9e645d3df6344cecb006ee6403ba5c03",
+  "sourceFingerprint": "5ebe76138ddca7429be14c56c66c4800d3d2d77db53a403ae06f168d64e9707a",
   "schemaVersion": 1,
   "locale": "nl",
   "blocks": [
@@ -74,6 +74,14 @@
         "class": "text-2xl sm:text-3xl font-black tracking-tight mt-12 mb-4"
       },
       "html": "Test je bestand op iPhone"
+    },
+    {
+      "kind": "html",
+      "tag": "p",
+      "attributes": {
+        "class": "text-text-muted"
+      },
+      "html": "Open na het downloaden Bestanden → Blader → Downloads. Tik op een ZIP om een map te maken en zoek daarin het .cube-bestand. Apple legt uit <a class=\"text-accent hover:underline\" href=\"https://support.apple.com/en-us/102440\" rel=\"noreferrer\" target=\"_blank\">waar je downloads vindt</a> en <a class=\"text-accent hover:underline\" href=\"https://support.apple.com/en-us/102532\" rel=\"noreferrer\" target=\"_blank\">hoe je ZIP-bestanden opent</a>. Selecteer de LUT, niet het ZIP-bestand."
     },
     {
       "kind": "html",

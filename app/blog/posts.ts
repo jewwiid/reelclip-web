@@ -110,7 +110,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title: "DJI Osmo Pocket 3 LUTs: the official download and iPhone workflow",
     description: "Find DJI’s official Pocket 3 D-Log M to Rec.709 LUT, identify your recording mode and test a matching .cube file on iPhone.",
     publishedAt: "2026-08-25",
-    updatedAt: "2026-10-21",
+    updatedAt: "2026-12-15",
     category: "Roundup",
     primaryKeyword: "dji osmo pocket 3 luts",
     readMinutes: 4,
